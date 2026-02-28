@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Frontend Dashboard</h1>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <!-- Counter Section -->
+  <section class="counter-section">
+    <h2>Counter</h2>
+    <div class="counter-value" id="counter">0</div>
+    <div class="counter-buttons">
+      <button id="decrement">-</button> 
+      <button id="reset">Reset</button>
+      <button id="increment">+</button>
+    </div>
+  </section>
+
+  <!-- Users Section -->
+  <section class="users-section">
+    <h2>Users</h2>
+    <button id="loadUsers">Load Users</button>
+    <div id="usersContainer" class="users-container"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
